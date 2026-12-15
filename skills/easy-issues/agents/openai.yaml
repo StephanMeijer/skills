@@ -1,0 +1,4 @@
+interface:
+  display_name: "Easy Issues"
+  short_description: "Find the n easiest open issues to fix, sized from the code"
+  default_prompt: "Use $easy-issues to read this repository's open issues, size each one in the code, and give me the 3 easiest to fix, with where the change lands and how to tell it is done."
