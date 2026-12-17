@@ -1,0 +1,4 @@
+interface:
+  display_name: "Changelog"
+  short_description: "Leave changelogs alone unless the repository's docs require manual entries"
+  default_prompt: "Use $changelog to check whether this repository's documentation requires a manual changelog entry for the current change, and add one only if it does."
