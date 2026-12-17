@@ -46,13 +46,31 @@ List the skills in this repository:
 npx skills add StephanMeijer/skills --list
 ```
 
-Install one skill by the name in the table above:
+Install one skill by the name in the table above, for your user account (`-g`) so every project and supported agent sees it:
 
 ```bash
-npx skills add StephanMeijer/skills --skill <name>
+npx skills add StephanMeijer/skills --skill git-lfs -g
 ```
 
-You can target a specific supported agent with `--agent`, or install globally with `--global`.
+Install several, or all of them:
+
+```bash
+npx skills add StephanMeijer/skills --skill git-commit create-pull-request -g
+npx skills add StephanMeijer/skills --skill '*' -g
+```
+
+Leave out `-g` to install into the current project only. Limit the agents with `-a`, for example `-a claude-code opencode`, and skip the prompts with `-y`.
+
+## Update
+
+Update every globally installed skill, or only some:
+
+```bash
+npx skills update -g
+npx skills update git-lfs create-pull-request -g
+```
+
+Use `-p` instead of `-g` for skills installed into the current project. Always pass `-g` or `-p`: without them the CLI picks the scope itself, and a stray `skills-lock.json` in the current folder makes it update that project instead of your global skills.
 
 ## Recommended GitHub CLI extensions
 
