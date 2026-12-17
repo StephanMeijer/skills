@@ -19,6 +19,7 @@ Licensed under the [MIT License](LICENSE).
 | `easy-issues` | Find the `n` easiest open issues to fix (default 3) on any tracker, sized from the code each one touches. |
 | `email-campaign` | Build an evidence-based case and get companies, officials, allies, and press to engage by e-mail. |
 | `git-commit` | Commit as one GPG-signed, signed-off Conventional Commit with a short subject line and no body. |
+| `git-lfs` | Steer big and binary files into Git LFS, install and enable it when missing, and convert files already committed. |
 | `github-actions` | Write, harden, and debug GitHub Actions workflows: SHA-pinned via `gh actions-lock`, least privilege, injection-safe. |
 | `github-issue` | Create and manage GitHub issues with native metadata, relationships, projects, fields, and security workflows. |
 | `merge-pull-request` | Merge a PR by rebase, squash, or merge commit with an explicit message, so each change lands as exactly one changelog entry, then clean up its branch and worktrees. |

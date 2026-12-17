@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git LFS"
+  short_description: "Store big and binary files with Git LFS and install it when missing"
+  default_prompt: "Use $git-lfs to find big or binary files in this repository, install and enable Git LFS if needed, track them in .gitattributes, and verify they are stored as LFS pointers."
