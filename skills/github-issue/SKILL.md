@@ -39,6 +39,8 @@ Write a concise, actionable title. Structure the body around the repository's is
 
 Open the body with a short **ELI5** section: one to three sentences in everyday words, no jargon, no file or function names, saying what the problem or request is and why it matters. With a template, put the ELI5 at its top rather than replacing it.
 
+Prefer visuals over description alone. When the issue concerns anything a user can see, such as a bug, a layout problem, a confusing flow, or a requested UI change, add a screenshot, a short recording, or a mockup or diagram that shows it, with alt text saying what it shows. For a bug, show the current behaviour and, where it helps, what it should look like. Upload them with `gh issue create --attach '<path>#<alt text>'` or `gh issue edit NUMBER --attach …`; a `![alt](./file.png)` reference in the body file is rewritten to the uploaded URL. Never link to private or temporary storage, and crop out secrets and personal data. For terminal output, a fenced code block of the real text beats an image.
+
 Keep secrets, credentials, exploit details, and non-public vulnerability information out of public issues; route sensitive reports through the security workflow in [references/relationships-and-security.md](references/relationships-and-security.md).
 
 Put non-trivial Markdown in a file and pass `--body-file` so the shell cannot expand an inline body. Review the exact title, body, repository, and metadata before creating the issue.
