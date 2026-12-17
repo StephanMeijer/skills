@@ -10,7 +10,7 @@ Turn local work into pull requests a reviewer can understand in minutes. Three r
 
 1. **Small.** Several focused PRs over one large one. Each PR does one thing and passes its checks alone.
 2. **ELI5.** Every description opens with a plain-language explanation anyone on the team could follow.
-3. **Screenshots when visual.** Any change a user can see ships with screenshots in the description.
+3. **Before and after screenshots.** Whenever possible, and always when a user can see the change, the description shows a before and an after screenshot side by side in a table, so anyone can see what changed without reading the diff.
 
 ## Set the Authority Boundary
 
@@ -50,7 +50,9 @@ A private security fix runs the complete locally reproducible gate; hosted CI an
 
 A change is visual when anything a user sees could look different: UI components, styles, layout, copy, icons, images, generated documents, charts, emails, or CLI output formatting. When in doubt, treat it as visual.
 
-Follow [references/screenshots.md](references/screenshots.md): capture before and after screenshots of every affected screen or state and upload them to the PR description with `gh pr create --attach` or `gh pr edit --attach`. Never commit screenshots to the PR branch.
+Even for a change that is not strictly visual, add before and after screenshots when they help a reader understand it, such as a changed error message, log line, or report.
+
+Follow [references/screenshots.md](references/screenshots.md): capture before and after screenshots of every affected screen or state, upload them to the PR description with `gh pr create --attach` or `gh pr edit --attach`, and present them in a Before | After table, one row per screen or state. A lone after screenshot does not show what changed; when a before cannot be captured, say why in the description. Never commit screenshots to the PR branch.
 
 ## Write the Description
 

@@ -58,7 +58,7 @@ Do not print or log the token.
 
 ## Presenting Them
 
-Put before and after side by side in a table, one row per screen or state:
+Always put before and after side by side in a table, one row per screen or state, so a reader who never runs the code still sees the difference at a glance:
 
 ```markdown
 | Before | After |
