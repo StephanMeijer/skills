@@ -1,0 +1,4 @@
+interface:
+  display_name: "Woo Request"
+  short_description: "Scope, file, track, and contest Dutch Woo requests"
+  default_prompt: "Use $woo-request to check whether the information is already public, draft a precise Woo-verzoek in Dutch, compute the deadlines, and contest a late or refused decision through bezwaar and beroep."

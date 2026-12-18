@@ -38,6 +38,7 @@ Licensed under the [MIT License](LICENSE).
 | `shopping` | Compare products, offers, and reviews across the wider web before buying. |
 | `squash-pull-request` | Rebase a PR onto its base and squash it into one GPG-signed, signed-off commit with a subject line only. |
 | `support-ticket` | Advance technical support cases with falsifiable tests, evidence analysis, and actionable provider updates. |
+| `woo-request` | Scope, draft, file, and track Dutch Wet open overheid (Woo) requests, and contest decisions through bezwaar and beroep. |
 
 ## Install
 
