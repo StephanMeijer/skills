@@ -2,6 +2,8 @@
 
 Open a follow-up issue for every out-of-scope finding (see the scope rule in `SKILL.md`), and for other work a review or fix surfaces that is logical to track but out of scope for the PR: a pre-existing bug, a code-versus-spec gap, a flaky test, documentation debt, or a deferred feature. Do not file speculative wishes. Delegate filing to one sub-agent per batch. When the `github-issue` skill is installed, that sub-agent should follow it.
 
+On GitLab, read [gitlab.md](gitlab.md) first: it replaces the `gh` commands and GitHub fields below.
+
 ## For Each Issue
 
 1. **Deduplicate.** Search open and closed issues (`gh issue list --state all --search "<keywords>"`). If one already covers it, record `covered by #N` instead of filing.

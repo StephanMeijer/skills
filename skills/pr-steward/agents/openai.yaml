@@ -1,4 +1,4 @@
 interface:
   display_name: "PR Steward"
-  short_description: "Loop over open PRs until done, optionally automerging"
-  default_prompt: "Use $pr-steward to loop over every open pull request: review, fix feedback, rebase conflicts, report or automerge ready PRs, and stop when nothing is left."
+  short_description: "Loop over open PRs or MRs until done, optionally automerging"
+  default_prompt: "Use $pr-steward to loop over every open pull request or GitLab merge request: review, fix feedback, rebase conflicts, report or automerge ready PRs, and stop when nothing is left."

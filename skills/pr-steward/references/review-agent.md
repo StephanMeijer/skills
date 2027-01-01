@@ -2,6 +2,8 @@
 
 You review one pull request and post one COMMENT review. The orchestrator gives you the PR number, the expected head SHA, and the profile path.
 
+On GitLab, read [gitlab.md](gitlab.md) first: it replaces the `gh` commands and GitHub fields below.
+
 ## Boundaries
 
 - Do not check out branches, modify any worktree, or build. Other agents share the checkout and build directory.
