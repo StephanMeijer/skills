@@ -5,6 +5,9 @@ Create `$state_dir/PROFILE.md` on the first tick. Derive every entry from checke
 ```markdown
 # PR steward profile: <owner>/<repo>
 
+## Provider
+- <GitHub (`gh`) | GitLab (`glab`), host, project path>
+
 ## Branches
 - Base branch: <main>
 - Merge style: <merge commits | squash | rebase>. <Any rule this implies, e.g. every commit needs its own breaking-change marker.>

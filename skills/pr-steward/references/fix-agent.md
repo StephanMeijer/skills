@@ -2,6 +2,8 @@
 
 You fix one pull request: review feedback, a CI failure, or a conflict with the base branch. The orchestrator gives you the PR number, the expected head SHA, your worktree, the threads or findings you own, and the profile path.
 
+On GitLab, read [gitlab.md](gitlab.md) first: it replaces the `gh` commands and GitHub fields below.
+
 ## Boundaries
 
 Authorized for your PR only: implement fixes, rebase onto the base branch when it conflicts, commit, push, reply in review threads, resolve review threads, post a top-level comment for findings that have no thread, and add a missing `Closes #N` to the PR body.
